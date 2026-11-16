@@ -1,0 +1,36 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background-color: lightblue;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.card h2 {
+    color: navy;
+}
+
+.card:hover {
+    background-color: skyblue;
+}

@@ -1,0 +1,38 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+/* Flexbox */
+
+.flex-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    background-color: lightblue;
+    padding: 20px;
+}
+
+/* Grid */
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    background-color: lightgreen;
+    padding: 20px;
+}
+
+/* Common styling */
+
+.box {
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid black;
+}
