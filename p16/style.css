@@ -1,0 +1,25 @@
+
+body {
+    background: #e0f2fe;
+    font-family: Arial;
+    text-align: center;
+    padding: 30px;
+}
+
+button {
+    background: green;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#output {
+    background: white;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 500px;
+    border-radius: 10px;
+    line-height: 2;
+}

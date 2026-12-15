@@ -1,0 +1,57 @@
+
+body {
+    background: #dbeafe;
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.portfolio {
+    width: 280px;
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px gray;
+    animation: slide 1.5s ease;
+    transition: 0.5s;
+}
+
+.portfolio:hover,
+.portfolio:focus-within {
+    transform: rotate(2deg) scale(1.08);
+}
+
+.btn {
+    display: inline-block;
+    background: blue;
+    color: white;
+    padding: 12px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:focus {
+    outline: 3px solid orange;
+}
+
+@keyframes slide {
+    from {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
